@@ -1,0 +1,100 @@
+/* .city-card {
+  background-color: red;
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+  display: inline-block;
+  padding: 20px;
+} */
+/* CSS for Property Card */
+.property-card {
+  background-color: black;
+  color: white;
+}
+
+/* Ensure all text inside the property card is white */
+.property-card .property-name,
+.property-card .property-address,
+.property-card .rent,
+.property-card .rent-unit,
+.property-card .interested-text,
+.property-card .btn {
+  color: white;
+}
+
+/* Change the border color for buttons to white */
+.property-card .btn {
+  border-color: white;
+}
+
+/* Change the heart icon color */
+.property-card .is-interested-image {
+  color: white;
+}
+.btn {
+  background: linear-gradient(
+    135.8deg,
+    rgb(26, 26, 29) 27.1%,
+    rgb(111, 34, 50) 77.5%
+  );
+}
+label {
+  color: black;
+}
+
+/* CSS for Modal Title with Gradient Text */
+.modal-title,
+span {
+  background: linear-gradient(
+    135.8deg,
+    rgb(26, 26, 29) 27.1%,
+    rgb(111, 34, 50) 77.5%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  /* text-fill-color: transparent; */
+}
+.breadcrumb {
+  background-color: black;
+  color: white;
+  height: 50px;
+  align-items: center;
+  font-size: 15px;
+}
+.breadcrumb-item > a {
+  color: white;
+}
+/* CSS for Filter, Highest Rent First, and Lowest Rent First Text */
+.filter-bar div {
+  color: white;
+}
+
+/* Optional: Change icon color to white as well */
+.filter-bar div img {
+  filter: brightness(0) invert(1);
+}
+/* Force text color to white in the filter bar */
+.filter-bar div span {
+  color: white !important;
+}
+
+/* Force text color to white in the filter bar */
+.filter-bar .col-auto {
+  color: white !important;
+}
+
+.filter-bar .col-auto span {
+  color: white !important;
+}
+
+/* Ensure anchor tags also have white color */
+.filter-bar .col-auto a {
+  color: white !important;
+}
+.filter {
+  display: inline;
+  color: white;
+  /* background-color: white; */
+}
+.showcase {
+  color: black;
+}
