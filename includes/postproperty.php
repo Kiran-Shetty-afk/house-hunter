@@ -57,12 +57,31 @@
           <div class="form-group">
             <label for="images">Upload Images:</label>
             <input type="file" class="form-control" id="images" name="image[]" multiple accept="image/*">
-            <p class="showcase"> You can upload multiple images to showcase your property.</p>
+            <p class="showcase">You can upload multiple images to showcase your property.</p>
           </div>
           
           <h4 class="showcase">Amenities:</h4>
           <div class="form-group amenities">
-            <!-- Add amenity options here if needed -->
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" id="wifi" name="amenities[]" value="wifi">
+              <label class="form-check-label" for="wifi">Wi-Fi</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" id="laundry" name="amenities[]" value="laundry">
+              <label class="form-check-label" for="laundry">Laundry</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" id="ac" name="amenities[]" value="ac">
+              <label class="form-check-label" for="ac">Air Conditioning</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" id="meals" name="amenities[]" value="meals">
+              <label class="form-check-label" for="meals">Meals</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" id="parking" name="amenities[]" value="parking">
+              <label class="form-check-label" for="parking">Parking</label>
+            </div>
           </div>
           
           <button type="submit" class="btn btn-primary">Submit Listing</button>
@@ -72,7 +91,6 @@
         </div>
         </form>
       </div>
-      
   </div>
 </div>
 
@@ -113,7 +131,7 @@ document.getElementById("postPropertyForm").addEventListener("submit", function(
             $("#successModal").modal("show");
             $("#postPropertyModal").modal("hide");
             this.reset();
-            document.getElementById("images").value = ""; // Explicitly clear the file input
+            document.getElementById("images").value = ""; // clear files
         } else {
             alert(data.message);
         }
